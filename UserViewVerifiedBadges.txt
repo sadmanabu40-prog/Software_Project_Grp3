@@ -1,0 +1,1 @@
+As a user, I want to see verified badges on profiles so that I can identify profiles that passed the platform's verification process.
