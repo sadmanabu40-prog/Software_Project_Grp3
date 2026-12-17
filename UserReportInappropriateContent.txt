@@ -1,0 +1,1 @@
+As a user, I want to report inappropriate contents so that the platform can remain respectful and safe.
