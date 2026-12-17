@@ -1,0 +1,1 @@
+As a property owner, I want to add rent, location, facilities, and room details so that tenants receive accurate listing information.
