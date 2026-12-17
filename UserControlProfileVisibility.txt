@@ -1,0 +1,1 @@
+As a user, I want to control the visibility of my profile information so that I can protect my privacy.
