@@ -1,0 +1,1 @@
+As a user, I want to create and update my personal profile so that other users can see relevant information about me.
