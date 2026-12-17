@@ -1,0 +1,1 @@
+As a property owner, I want to view all my active listings so that I can manage my advertisements in one place.
