@@ -1,0 +1,1 @@
+A notification is generated according to the member's notification settings.

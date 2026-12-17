@@ -1,0 +1,1 @@
+New messages appear in the conversation, and the unread status is updated.

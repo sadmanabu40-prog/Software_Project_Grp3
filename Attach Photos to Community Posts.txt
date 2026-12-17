@@ -1,0 +1,1 @@
+Supported image files are attached to the correct post and displayed with it.

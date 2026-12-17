@@ -1,0 +1,1 @@
+The feed displays posts from the user's eligible neighborhood or community.

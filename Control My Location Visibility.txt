@@ -1,0 +1,1 @@
+The selected location-visibility setting is respected in discovery and profile views.

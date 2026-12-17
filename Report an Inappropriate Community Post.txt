@@ -1,0 +1,1 @@
+A report is submitted with the selected reason and becomes available for moderation.

@@ -1,0 +1,1 @@
+Authorized members can access the group conversation and send messages.

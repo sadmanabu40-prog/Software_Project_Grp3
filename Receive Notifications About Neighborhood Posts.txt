@@ -1,0 +1,1 @@
+A notification is sent for eligible new community activity according to the user's settings.

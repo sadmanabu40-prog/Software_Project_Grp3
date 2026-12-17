@@ -1,0 +1,1 @@
+A valid post is saved and appears in the appropriate feed after applicable checks.
