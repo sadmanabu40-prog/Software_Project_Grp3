@@ -1,0 +1,1 @@
+As a property owner, I want to update the availability status of my property so that tenants know whether the property is still available.
