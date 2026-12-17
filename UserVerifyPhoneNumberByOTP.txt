@@ -1,0 +1,1 @@
+As a user, I want to verify my phone number through OTP so that my account has a verified contact number.
