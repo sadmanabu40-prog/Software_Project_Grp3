@@ -1,0 +1,1 @@
+As a roommate seeker, I want to create a roommate profile so that other people can discover me as a potential roommate.
