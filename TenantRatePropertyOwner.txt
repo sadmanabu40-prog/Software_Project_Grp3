@@ -1,0 +1,1 @@
+As a tenant, I want to rate a property owner so that other users can understand the owner's reliability.
