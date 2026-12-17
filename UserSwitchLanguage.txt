@@ -1,0 +1,1 @@
+As a user, I want to switch between Bangla and English so that I can use the app in my preferred language.
