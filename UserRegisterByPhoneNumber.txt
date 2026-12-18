@@ -1,0 +1,1 @@
+As a user, I want to register using my phone number so that I can create an account.

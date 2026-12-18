@@ -1,0 +1,1 @@
+As a user, I want to request an identity verification so that other users can see that my profile is a verified one.

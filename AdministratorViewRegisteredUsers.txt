@@ -1,0 +1,1 @@
+As an administrator, I want to view registered users so that I can monitor platform activity.

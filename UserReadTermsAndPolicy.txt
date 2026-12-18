@@ -1,0 +1,1 @@
+As a user, I want to read the privacy policy and terms of service so that I can understand how my information is handled.

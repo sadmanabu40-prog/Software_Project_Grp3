@@ -1,0 +1,1 @@
+As a user, I want to log out of my account so that my account is protected after I finish using it.
