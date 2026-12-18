@@ -1,1 +1,1 @@
-
+Tenant scan filter out properties by their prices either in decreasing or increasing range
