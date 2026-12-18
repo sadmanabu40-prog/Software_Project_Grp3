@@ -1,0 +1,1 @@
+As a property owner, I want to view interested tenants' basic profiles so that I can understand who is contacting me.

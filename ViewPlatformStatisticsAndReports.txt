@@ -1,0 +1,1 @@
+As an administrator, I want to view platform statistics and reports so that I can monitor overall system activity.

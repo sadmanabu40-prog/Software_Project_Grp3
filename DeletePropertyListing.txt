@@ -1,0 +1,1 @@
+As a property owner, I want to delete a property listing so that I can remove a listing I no longer want to advertise.

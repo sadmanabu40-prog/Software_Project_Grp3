@@ -1,0 +1,1 @@
+As a property owner, I want to create a property listing so that potential tenants can discover my property.
