@@ -1,1 +1,2 @@
+Tenants can use properties from favorite lists
 
