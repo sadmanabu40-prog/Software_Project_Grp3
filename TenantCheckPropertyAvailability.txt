@@ -1,0 +1,1 @@
+Tenant can check if the property is available at the given time

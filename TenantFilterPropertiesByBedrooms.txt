@@ -1,0 +1,2 @@
+Tenant scan filter all properties by the amount of bedrooms they have
+
