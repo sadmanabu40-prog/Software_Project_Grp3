@@ -1,0 +1,1 @@
+A permitted message is delivered to the selected conversation and appears in its history.
